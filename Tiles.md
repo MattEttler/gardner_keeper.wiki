@@ -1,0 +1,1 @@
+It's just recaptcha, okay? Good ideas are just good ideas. I'm not gonna try and mask this as anything other than a complete rip off. This is poor mans recaptcha. ([*recaptcha*](https://www.google.com/recaptcha/intro/v3.html) *is free to use*)
