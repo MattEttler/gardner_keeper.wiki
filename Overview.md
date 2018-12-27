@@ -14,7 +14,7 @@ There are many planned modes, currently only one is actually functional.
 
 Mode | Status
 --- | ---
-**Pepper, Not Pepper** | **Functional**
+**[Pepper - Not Pepper](https://github.com/MattHirdler/gardner_keeper/wiki/Pepper---Not-Pepper)** | **Functional**
 **Puzzle** | Not started
 **Tiles** | WIP
 *Pep Tap* | WIP
