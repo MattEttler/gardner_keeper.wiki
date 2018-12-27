@@ -11,7 +11,7 @@ Seriously it's 2018 object detection is so important it should basically be free
 ## how?
 
 There are many planned modes, currently only one is actually functional.
-
+The ideal state would be turn this into a library of webcomponents and create a few different applications using them in various ways. I think that will be the most user friendly way of implementing them.
 Mode | Status
 --- | ---
 **[Pepper - Not Pepper](https://github.com/MattHirdler/gardner_keeper/wiki/Pepper---Not-Pepper)** | **Functional**
