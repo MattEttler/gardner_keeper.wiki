@@ -16,5 +16,5 @@ Mode | Status
 --- | ---
 **[Pepper - Not Pepper](https://github.com/MattHirdler/gardner_keeper/wiki/Pepper---Not-Pepper)** | **Functional**
 **Puzzle** | Not started
-**Tiles** | WIP
+**[Tiles](https://github.com/MattHirdler/gardner_keeper/wiki/Tiles)** | WIP
 *Pep Tap* | WIP
