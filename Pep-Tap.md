@@ -1,0 +1,2 @@
+This is pretty much the idea that you just let users tap on peppers, randomize a radius, and tag it.
+This definitely seems like one that has the best chance at collecting relatively accurate annotations. Also I could see this being turned into a really boring game really easily, only downside is it would be boring.
